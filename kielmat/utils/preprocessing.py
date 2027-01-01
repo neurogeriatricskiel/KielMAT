@@ -906,7 +906,7 @@ def signal_decomposition_algorithm(
     # Integrate the detrended acceleration signal
     det_ver_acc_sig_LPInt = (
         scipy.integrate.cumulative_trapezoid(
-            detrended_vertical_acceleration_signal_lpf_rmzp, initial="0"
+            detrended_vertical_acceleration_signal_lpf_rmzp, initial=0
         )
         / target_sampling_frequency
     )
